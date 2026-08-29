@@ -1,0 +1,14 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*~
+
+# Distribution bundles built by Compress-Archive (see README, Packaging)
+cairn-skill.zip
+cairn-skill.skill
